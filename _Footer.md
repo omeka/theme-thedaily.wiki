@@ -1,0 +1,1 @@
+Do you have more questions about using or customizing "The Daily"? **<a href="https://forum.omeka.org/c/omeka-classic/themes">Ask for help on the Omeka forum.</a>**
